@@ -4,13 +4,13 @@
     "url": "https://mail.selgaraje.com",
     "icon": "https://icons.duckduckgo.com/ip3/mail.selgaraje.com.ico",
     "slug": "mail",
-    "status": "up",
-    "uptime": "83.74%",
-    "uptimeDay": "0.65%",
-    "uptimeWeek": "8.86%",
-    "uptimeMonth": "14.91%",
-    "uptimeYear": "38.10%",
-    "time": 1076,
+    "status": "down",
+    "uptime": "85.20%",
+    "uptimeDay": "1.39%",
+    "uptimeWeek": "8.97%",
+    "uptimeMonth": "14.94%",
+    "uptimeYear": "38.09%",
+    "time": 1075,
     "timeDay": 1473,
     "timeWeek": 1349,
     "timeMonth": 1291,
@@ -254,7 +254,7 @@
       "2026-12-17": 1250,
       "2026-12-20": 1176,
       "2026-12-21": 1379,
-      "2026-12-22": 223
+      "2026-12-22": 256
     }
   },
   {
@@ -262,16 +262,16 @@
     "url": "mail.selgaraje.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "down",
+    "status": "up",
     "uptime": "80.71%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "91.34%",
-    "uptimeMonth": "86.62%",
+    "uptimeDay": "98.89%",
+    "uptimeWeek": "91.23%",
+    "uptimeMonth": "86.59%",
     "uptimeYear": "98.34%",
     "time": 154,
-    "timeDay": 0,
-    "timeWeek": 158,
-    "timeMonth": 150,
+    "timeDay": 177,
+    "timeWeek": 160,
+    "timeMonth": 151,
     "timeYear": 153,
     "dailyMinutesDown": {
       "2026-02-05": 140,
@@ -302,7 +302,7 @@
       "2026-12-19": 22,
       "2026-12-20": 261,
       "2026-12-21": 57,
-      "2026-12-22": 5
+      "2026-12-22": 16
     }
   },
   {
@@ -388,7 +388,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "12.20%",
+    "uptimeYear": "12.19%",
     "time": 2175,
     "timeDay": 0,
     "timeWeek": 0,
@@ -397,7 +397,7 @@
     "dailyMinutesDown": {
       "2026-01-27": 601,
       "2026-01-26": 792,
-      "2026-12-22": 233,
+      "2026-12-22": 277,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -730,7 +730,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "2.95%",
-    "uptimeYear": "36.39%",
+    "uptimeYear": "36.38%",
     "time": 776,
     "timeDay": 574,
     "timeWeek": 574,
@@ -950,7 +950,7 @@
       "2026-11-22": 1440,
       "2026-11-24": 1420,
       "2026-11-25": 1275,
-      "2026-12-22": 233,
+      "2026-12-22": 277,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -1020,12 +1020,12 @@
     "url": "https://news.selgaraje.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.selgaraje.com.ico",
     "slug": "news",
-    "status": "up",
+    "status": "down",
     "uptime": "85.68%",
-    "uptimeDay": "0.05%",
-    "uptimeWeek": "9.36%",
-    "uptimeMonth": "15.39%",
-    "uptimeYear": "38.19%",
+    "uptimeDay": "2.40%",
+    "uptimeWeek": "9.69%",
+    "uptimeMonth": "15.47%",
+    "uptimeYear": "38.18%",
     "time": 896,
     "timeDay": 1308,
     "timeWeek": 1239,
@@ -1270,7 +1270,7 @@
       "2026-12-17": 1226,
       "2026-12-20": 1161,
       "2026-12-21": 1364,
-      "2026-12-22": 232
+      "2026-12-22": 242
     }
   },
   {
@@ -1303,7 +1303,7 @@
       "2026-04-20": 131,
       "2026-04-21": 293,
       "2026-04-26": 292,
-      "2026-12-22": 233,
+      "2026-12-22": 277,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -1541,11 +1541,11 @@
     "url": "https://belenos.selgaraje.com",
     "icon": "https://icons.duckduckgo.com/ip3/belenos.selgaraje.com.ico",
     "slug": "belenos",
-    "status": "up",
-    "uptime": "85.78%",
-    "uptimeDay": "0.04%",
-    "uptimeWeek": "9.73%",
-    "uptimeMonth": "15.72%",
+    "status": "down",
+    "uptime": "85.79%",
+    "uptimeDay": "3.06%",
+    "uptimeWeek": "10.16%",
+    "uptimeMonth": "15.82%",
     "uptimeYear": "38.26%",
     "time": 716,
     "timeDay": 931,
@@ -1788,7 +1788,7 @@
       "2026-12-17": 1217,
       "2026-12-20": 1151,
       "2026-12-21": 1355,
-      "2026-12-22": 233
+      "2026-12-22": 234
     }
   }
 ]
